@@ -10,7 +10,6 @@ Dana flips houses and lost money on 6 of her last 20. She has 20 new deals. Buil
 `python3 app.py`, then open http://127.0.0.1:8000 (Python 3.9+, nothing to install).
 Test: `python3 test_logic.py`
 
-House photos are private and not in the repo. Put them in `deals/<house>/photos/`.
 
 ## My decisions
 
