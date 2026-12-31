@@ -1,0 +1,14 @@
+{
+  "id": 13,
+  "address": "22 Orchard St",
+  "asking_price": 217000,
+  "beds": 4,
+  "baths": 2.5,
+  "year_built": 2009,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg",
+    "photos/3.jpg"
+  ]
+}

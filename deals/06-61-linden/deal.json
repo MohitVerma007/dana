@@ -1,0 +1,14 @@
+{
+  "id": 6,
+  "address": "61 Linden St",
+  "asking_price": 326000,
+  "beds": 3,
+  "baths": 2.5,
+  "year_built": 1998,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg",
+    "photos/3.jpg"
+  ]
+}

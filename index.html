@@ -1,0 +1,43 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dana's deal triage</title>
+<style>
+body{font:16px/1.45 system-ui,sans-serif;margin:0 auto;max-width:1100px;padding:16px;background:#f6f8f9;color:#17252d}
+.w{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#fff}th,td{padding:9px;border-bottom:1px solid #dbe3e7;text-align:left}
+b.v{display:inline-block;padding:2px 8px;color:#fff;border-radius:3px;font-size:13px}
+.SHORTLIST{background:#17693a}.NEGOTIATE{background:#1d5a96}.INSPECT{background:#8a5a00}.PASS{background:#9b2c2c}
+.note{border-left:5px solid #8a5a00;padding:8px 12px;background:#fff3d6}
+.photos{display:flex;flex-wrap:wrap;gap:12px}figure{margin:0;width:250px}img{width:100%}
+input{width:110px;padding:5px;display:block}label{display:inline-block;margin:0 12px 8px 0;font-size:14px}
+a{color:#1d5a96}
+</style>
+<h1>Deal triage</h1>
+<p class="note"><strong>Demo numbers only.</strong> Home size, comparable sales, resale value and repair costs are made up. Do not make an offer from them.</p>
+<main id="m">Loading deals…</main>
+<script>
+const $=n=>(n<0?'-$':'$')+Math.abs(Math.round(n)).toLocaleString('en-US');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`);
+const badge=d=>`<b class="v ${d.verdict}">${d.verdict}</b>`;
+const table=(h,rows)=>`<div class="w"><table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</table></div>`;
+const get=async u=>{const r=await fetch(u),j=await r.json();if(!r.ok)throw Error(j.error);return j};
+const range=d=>`${$(d.arv.low)} to ${$(d.arv.high)}`;
+const labels={arv:'Resale value (ARV)',acquisition_pct:'Buying costs %',selling_pct:'Selling costs %',monthly_holding:'Holding per month',holding_months:'Months held',fixed_costs:'Fixed costs',target_profit:'Target profit'};
+async function list(){
+ const all=await get('/api/deals');
+ m.innerHTML=table(['Address','Verdict','Asking','Resale value range','Max offer','Profit at asking','Confidence'],all.map(d=>[
+  `<a href="#${d.id}">${esc(d.address)}</a>`,`${badge(d)}<br><small>${esc(d.reason)}</small>`,$(d.asking_price),range(d),$(d.mao),$(d.profit),`${d.confidence}<br><small>${d.risks.length} warning(s)</small>`]));
+}
+function brief(d,values){
+ m.innerHTML=`<p><a href="#">Back to all deals</a></p><h2>${esc(d.address)} ${badge(d)}</h2>
+ <p>${esc(d.reason)} <strong>Next: ${d.next_action}</strong></p>
+ <p>${d.beds} bed, ${d.baths} bath, built ${d.year_built}, ${d.sqft} sq ft (made up), ${esc(d.occupancy)}. Confidence: ${d.confidence}.</p>
+ <p>Asking <strong>${$(d.asking_price)}</strong>. Max offer <strong>${$(d.mao)}</strong>. Profit at asking <strong>${$(d.profit)}</strong>. Resale ${range(d)}.</p>
+ <ul>${d.risks.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>
+ <h3>Try your own numbers</h3><form id="f">${Object.entries(labels).map(([k,l])=>`<label>${l}<input name="${k}" inputmode="decimal" value="${esc(values[k]??(k=='arv'?'':d.assumptions[k]))}" placeholder="${k=='arv'?Math.round(d.arv.base):''}"></label>`).join('')}<button>Recalculate</button> <span id="e" role="alert"></span></form>
+ <h3>Photos and visible repairs</h3><div class="photos">${d.photos.map((_,i)=>`<figure><a href="/photo/${d.id}/${i+1}" target="_blank"><img src="/photo/${d.id}/${i+1}" alt="Photo ${i+1}"></a><figcaption>Photo ${i+1}${d.items.filter(x=>x.photo==i+1).map(x=>`<br>${esc(x.note)}: ${$(x.cost)}`).join('')}</figcaption></figure>`).join('')}</div>
+ <h3>Costs</h3>${table(['Item','Amount'],Object.entries(d.costs).map(([k,v])=>[k,$(v)]))}
+ <h3>Comparable sales (made up)</h3>${table(['Sale','Price','Per sq ft','Sq ft','Condition','Date'],d.comps.map(c=>[c.name,$(c.sale_price),$(c.price_per_sqft),c.sqft,c.condition,c.sale_date]))}`;
+ f.onsubmit=async ev=>{ev.preventDefault();const v=Object.fromEntries(new FormData(f));
+  try{brief(await get(`/api/deal/${d.id}?${new URLSearchParams(v)}`),v)}catch(x){e.textContent=x.message}};
+}
+async function route(){try{const id=location.hash.slice(1);id?brief(await get('/api/deal/'+id),{}):await list()}catch(x){m.textContent='Could not load: '+x.message}scrollTo(0,0)}
+onhashchange=route;route();
+</script>

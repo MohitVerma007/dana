@@ -1,0 +1,246 @@
+{
+ "_notice": "SYNTHETIC DEMO DATA - not a real valuation or quote",
+ "reviewed": "AI review of static interior photos; not an inspection",
+ "properties": {
+  "1": [
+   {
+    "category": "paint",
+    "photo": 1,
+    "note": "dated walls and trim"
+   },
+   {
+    "category": "flooring",
+    "photo": 3,
+    "note": "worn bare subfloor"
+   }
+  ],
+  "2": [
+   {
+    "category": "paint",
+    "photo": 1,
+    "note": "dated two-tone walls"
+   },
+   {
+    "category": "flooring",
+    "photo": 2,
+    "note": "stained floor covering"
+   }
+  ],
+  "3": [
+   {
+    "category": "flood",
+    "photo": 1,
+    "note": "drywall cut to flood line with exposed studs"
+   },
+   {
+    "category": "kitchen",
+    "photo": 4,
+    "note": "cabinets and floor damaged"
+   }
+  ],
+  "4": [
+   {
+    "category": "kitchen_light",
+    "photo": 1,
+    "note": "dated kitchen"
+   },
+   {
+    "category": "paint",
+    "photo": 2,
+    "note": "walls need repaint"
+   }
+  ],
+  "5": [
+   {
+    "category": "kitchen_light",
+    "photo": 2,
+    "note": "open wall section and dated backsplash"
+   },
+   {
+    "category": "paint",
+    "photo": 1,
+    "note": "touch-up"
+   }
+  ],
+  "6": [
+   {
+    "category": "paint",
+    "photo": 2,
+    "note": "dark accent walls"
+   }
+  ],
+  "7": [
+   {
+    "category": "paint",
+    "photo": 2,
+    "note": "strong wall colours"
+   },
+   {
+    "category": "flooring",
+    "photo": 4,
+    "note": "worn wood floor"
+   },
+   {
+    "category": "mold",
+    "photo": 3,
+    "note": "wall staining that may be mould"
+   },
+   {
+    "category": "kitchen",
+    "photo": 1,
+    "note": "worn counters and missing appliance"
+   }
+  ],
+  "8": [
+   {
+    "category": "paint",
+    "photo": 1,
+    "note": "light refresh"
+   }
+  ],
+  "9": [
+   {
+    "category": "electrical_check",
+    "photo": 1,
+    "note": "electrical panel open and needs a licensed check"
+   }
+  ],
+  "10": [
+   {
+    "category": "gut",
+    "photo": 1,
+    "note": "stripped to studs with debris"
+   }
+  ],
+  "11": [
+   {
+    "category": "bath",
+    "photo": 2,
+    "note": "damaged vanity and stained floor"
+   },
+   {
+    "category": "kitchen",
+    "photo": 3,
+    "note": "broken cabinets"
+   },
+   {
+    "category": "paint",
+    "photo": 1,
+    "note": "scuffed walls"
+   }
+  ],
+  "12": [
+   {
+    "category": "paint",
+    "photo": 2,
+    "note": "refresh"
+   },
+   {
+    "category": "carpentry",
+    "photo": 1,
+    "note": "interior courtyard glazing and wood trim need checking"
+   }
+  ],
+  "13": [
+   {
+    "category": "flooring",
+    "photo": 1,
+    "note": "soiled carpet with debris"
+   },
+   {
+    "category": "carpentry",
+    "photo": 2,
+    "note": "detached closet door"
+   }
+  ],
+  "14": [
+   {
+    "category": "paint",
+    "photo": 1,
+    "note": "refresh"
+   }
+  ],
+  "15": [
+   {
+    "category": "kitchen",
+    "photo": 3,
+    "note": "dirty dated kitchen"
+   },
+   {
+    "category": "flooring",
+    "photo": 4,
+    "note": "worn stair carpet"
+   },
+   {
+    "category": "paint",
+    "photo": 1,
+    "note": "repaint"
+   }
+  ],
+  "16": [
+   {
+    "category": "water_damage",
+    "photo": 1,
+    "note": "ceiling stain and open hole from a likely leak"
+   },
+   {
+    "category": "mold",
+    "photo": 2,
+    "note": "ceiling spotting that may be mould"
+   },
+   {
+    "category": "flooring",
+    "photo": 2,
+    "note": "damaged floor"
+   }
+  ],
+  "17": [
+   {
+    "category": "paint",
+    "photo": 1,
+    "note": "light refresh"
+   }
+  ],
+  "18": [
+   {
+    "category": "flooring",
+    "photo": 1,
+    "note": "stained carpet"
+   },
+   {
+    "category": "bath_light",
+    "photo": 2,
+    "note": "shower needs cleaning and regrout"
+   }
+  ],
+  "19": [
+   {
+    "category": "flooring",
+    "photo": 1,
+    "note": "badly stained carpet"
+   },
+   {
+    "category": "bath",
+    "photo": 3,
+    "note": "dated vanity and open ceiling holes"
+   },
+   {
+    "category": "paint",
+    "photo": 2,
+    "note": "repaint"
+   }
+  ],
+  "20": [
+   {
+    "category": "kitchen_light",
+    "photo": 1,
+    "note": "dated cabinets and wallpaper border"
+   },
+   {
+    "category": "paint",
+    "photo": 2,
+    "note": "light refresh"
+   }
+  ]
+ }
+}

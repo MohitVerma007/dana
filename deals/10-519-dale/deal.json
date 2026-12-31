@@ -1,0 +1,14 @@
+{
+  "id": 10,
+  "address": "519 Dale St",
+  "asking_price": 170500,
+  "beds": 3,
+  "baths": 2,
+  "year_built": 1920,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg",
+    "photos/3.jpg"
+  ]
+}

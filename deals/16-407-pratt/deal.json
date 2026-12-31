@@ -1,0 +1,13 @@
+{
+  "id": 16,
+  "address": "407 Pratt St",
+  "asking_price": 190500,
+  "beds": 3,
+  "baths": 2,
+  "year_built": 1979,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg"
+  ]
+}

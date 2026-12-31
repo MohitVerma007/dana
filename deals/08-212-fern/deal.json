@@ -1,0 +1,13 @@
+{
+  "id": 8,
+  "address": "212 Fern St",
+  "asking_price": 318500,
+  "beds": 4,
+  "baths": 3,
+  "year_built": 2008,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg"
+  ]
+}

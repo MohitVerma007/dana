@@ -1,0 +1,19 @@
+{
+ "_notice": "SYNTHETIC DEMO DATA - not a real valuation or quote",
+ "contingency_pct": 15,
+ "unseen_allowance": 10000,
+ "costs": {
+  "paint": 4000,
+  "flooring": 7000,
+  "kitchen": 15000,
+  "kitchen_light": 5000,
+  "bath": 8000,
+  "bath_light": 2500,
+  "electrical_check": 1500,
+  "carpentry": 2500,
+  "water_damage": 12000,
+  "mold": 6000,
+  "flood": 40000,
+  "gut": 90000
+ }
+}

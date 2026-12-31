@@ -1,0 +1,14 @@
+{
+  "id": 17,
+  "address": "13 Garnet St",
+  "asking_price": 204500,
+  "beds": 3,
+  "baths": 2,
+  "year_built": 1996,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg",
+    "photos/3.jpg"
+  ]
+}

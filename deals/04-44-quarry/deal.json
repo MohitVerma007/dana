@@ -1,0 +1,13 @@
+{
+  "id": 4,
+  "address": "44 Quarry St",
+  "asking_price": 222500,
+  "beds": 4,
+  "baths": 2,
+  "year_built": 1960,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg"
+  ]
+}

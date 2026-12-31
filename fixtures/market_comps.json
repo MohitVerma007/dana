@@ -1,0 +1,745 @@
+{
+ "_notice": "SYNTHETIC DEMO DATA - not a real valuation or quote",
+ "properties": {
+  "1": {
+   "sqft": 1785,
+   "comps": [
+    {
+     "name": "Synthetic comp 1-1",
+     "sqft": 1838,
+     "price_per_sqft": 126,
+     "sale_price": 231588,
+     "condition": "renovated",
+     "sale_date": "2026-11-18"
+    },
+    {
+     "name": "Synthetic comp 1-2",
+     "sqft": 1640,
+     "price_per_sqft": 146,
+     "sale_price": 239440,
+     "condition": "renovated",
+     "sale_date": "2026-09-07"
+    },
+    {
+     "name": "Synthetic comp 1-3",
+     "sqft": 1619,
+     "price_per_sqft": 162,
+     "sale_price": 262278,
+     "condition": "updated",
+     "sale_date": "2026-08-03"
+    },
+    {
+     "name": "Synthetic comp 1-4",
+     "sqft": 1692,
+     "price_per_sqft": 182,
+     "sale_price": 307944,
+     "condition": "updated",
+     "sale_date": "2026-05-27"
+    }
+   ]
+  },
+  "2": {
+   "sqft": 1999,
+   "comps": [
+    {
+     "name": "Synthetic comp 2-1",
+     "sqft": 2051,
+     "price_per_sqft": 141,
+     "sale_price": 289191,
+     "condition": "renovated",
+     "sale_date": "2026-09-19"
+    },
+    {
+     "name": "Synthetic comp 2-2",
+     "sqft": 1957,
+     "price_per_sqft": 149,
+     "sale_price": 291593,
+     "condition": "renovated",
+     "sale_date": "2026-05-18"
+    },
+    {
+     "name": "Synthetic comp 2-3",
+     "sqft": 2142,
+     "price_per_sqft": 155,
+     "sale_price": 332010,
+     "condition": "updated",
+     "sale_date": "2026-08-05"
+    },
+    {
+     "name": "Synthetic comp 2-4",
+     "sqft": 2015,
+     "price_per_sqft": 163,
+     "sale_price": 328445,
+     "condition": "updated",
+     "sale_date": "2026-09-27"
+    }
+   ]
+  },
+  "3": {
+   "sqft": 1492,
+   "comps": [
+    {
+     "name": "Synthetic comp 3-1",
+     "sqft": 1453,
+     "price_per_sqft": 140,
+     "sale_price": 203420,
+     "condition": "renovated",
+     "sale_date": "2026-09-02"
+    },
+    {
+     "name": "Synthetic comp 3-2",
+     "sqft": 1527,
+     "price_per_sqft": 148,
+     "sale_price": 225996,
+     "condition": "updated",
+     "sale_date": "2026-10-18"
+    },
+    {
+     "name": "Synthetic comp 3-3",
+     "sqft": 1470,
+     "price_per_sqft": 154,
+     "sale_price": 226380,
+     "condition": "updated",
+     "sale_date": "2026-08-19"
+    },
+    {
+     "name": "Synthetic comp 3-4",
+     "sqft": 1618,
+     "price_per_sqft": 162,
+     "sale_price": 262116,
+     "condition": "updated",
+     "sale_date": "2026-07-08"
+    }
+   ]
+  },
+  "4": {
+   "sqft": 1712,
+   "comps": [
+    {
+     "name": "Synthetic comp 4-1",
+     "sqft": 1568,
+     "price_per_sqft": 176,
+     "sale_price": 275968,
+     "condition": "updated",
+     "sale_date": "2026-09-16"
+    },
+    {
+     "name": "Synthetic comp 4-2",
+     "sqft": 1840,
+     "price_per_sqft": 185,
+     "sale_price": 340400,
+     "condition": "updated",
+     "sale_date": "2026-07-20"
+    },
+    {
+     "name": "Synthetic comp 4-3",
+     "sqft": 1876,
+     "price_per_sqft": 193,
+     "sale_price": 362068,
+     "condition": "renovated",
+     "sale_date": "2026-09-14"
+    },
+    {
+     "name": "Synthetic comp 4-4",
+     "sqft": 1597,
+     "price_per_sqft": 202,
+     "sale_price": 322594,
+     "condition": "updated",
+     "sale_date": "2026-06-16"
+    }
+   ]
+  },
+  "5": {
+   "sqft": 1615,
+   "comps": [
+    {
+     "name": "Synthetic comp 5-1",
+     "sqft": 1700,
+     "price_per_sqft": 140,
+     "sale_price": 238000,
+     "condition": "updated",
+     "sale_date": "2026-07-23"
+    },
+    {
+     "name": "Synthetic comp 5-2",
+     "sqft": 1566,
+     "price_per_sqft": 145,
+     "sale_price": 227070,
+     "condition": "updated",
+     "sale_date": "2026-09-26"
+    },
+    {
+     "name": "Synthetic comp 5-3",
+     "sqft": 1600,
+     "price_per_sqft": 149,
+     "sale_price": 238400,
+     "condition": "renovated",
+     "sale_date": "2026-07-16"
+    },
+    {
+     "name": "Synthetic comp 5-4",
+     "sqft": 1678,
+     "price_per_sqft": 154,
+     "sale_price": 258412,
+     "condition": "renovated",
+     "sale_date": "2026-05-24"
+    }
+   ]
+  },
+  "6": {
+   "sqft": 1648,
+   "comps": [
+    {
+     "name": "Synthetic comp 6-1",
+     "sqft": 1577,
+     "price_per_sqft": 153,
+     "sale_price": 241281,
+     "condition": "updated",
+     "sale_date": "2026-10-12"
+    },
+    {
+     "name": "Synthetic comp 6-2",
+     "sqft": 1490,
+     "price_per_sqft": 176,
+     "sale_price": 262240,
+     "condition": "updated",
+     "sale_date": "2026-07-06"
+    },
+    {
+     "name": "Synthetic comp 6-3",
+     "sqft": 1684,
+     "price_per_sqft": 196,
+     "sale_price": 330064,
+     "condition": "updated",
+     "sale_date": "2026-05-07"
+    },
+    {
+     "name": "Synthetic comp 6-4",
+     "sqft": 1736,
+     "price_per_sqft": 219,
+     "sale_price": 380184,
+     "condition": "renovated",
+     "sale_date": "2026-10-08"
+    }
+   ]
+  },
+  "7": {
+   "sqft": 1603,
+   "comps": [
+    {
+     "name": "Synthetic comp 7-1",
+     "sqft": 1468,
+     "price_per_sqft": 139,
+     "sale_price": 204052,
+     "condition": "updated",
+     "sale_date": "2026-08-18"
+    },
+    {
+     "name": "Synthetic comp 7-2",
+     "sqft": 1531,
+     "price_per_sqft": 161,
+     "sale_price": 246491,
+     "condition": "renovated",
+     "sale_date": "2026-11-14"
+    },
+    {
+     "name": "Synthetic comp 7-3",
+     "sqft": 1719,
+     "price_per_sqft": 179,
+     "sale_price": 307701,
+     "condition": "updated",
+     "sale_date": "2026-10-14"
+    },
+    {
+     "name": "Synthetic comp 7-4",
+     "sqft": 1758,
+     "price_per_sqft": 201,
+     "sale_price": 353358,
+     "condition": "updated",
+     "sale_date": "2026-06-05"
+    }
+   ]
+  },
+  "8": {
+   "sqft": 1842,
+   "comps": [
+    {
+     "name": "Synthetic comp 8-1",
+     "sqft": 1743,
+     "price_per_sqft": 145,
+     "sale_price": 252735,
+     "condition": "renovated",
+     "sale_date": "2026-05-16"
+    },
+    {
+     "name": "Synthetic comp 8-2",
+     "sqft": 1963,
+     "price_per_sqft": 153,
+     "sale_price": 300339,
+     "condition": "renovated",
+     "sale_date": "2026-07-10"
+    },
+    {
+     "name": "Synthetic comp 8-3",
+     "sqft": 1659,
+     "price_per_sqft": 159,
+     "sale_price": 263781,
+     "condition": "updated",
+     "sale_date": "2026-09-12"
+    },
+    {
+     "name": "Synthetic comp 8-4",
+     "sqft": 1882,
+     "price_per_sqft": 167,
+     "sale_price": 314294,
+     "condition": "updated",
+     "sale_date": "2026-06-23"
+    }
+   ]
+  },
+  "9": {
+   "sqft": 1843,
+   "comps": [
+    {
+     "name": "Synthetic comp 9-1",
+     "sqft": 1827,
+     "price_per_sqft": 175,
+     "sale_price": 319725,
+     "condition": "updated",
+     "sale_date": "2026-08-13"
+    },
+    {
+     "name": "Synthetic comp 9-2",
+     "sqft": 1803,
+     "price_per_sqft": 181,
+     "sale_price": 326343,
+     "condition": "updated",
+     "sale_date": "2026-10-13"
+    },
+    {
+     "name": "Synthetic comp 9-3",
+     "sqft": 1681,
+     "price_per_sqft": 187,
+     "sale_price": 314347,
+     "condition": "renovated",
+     "sale_date": "2026-06-15"
+    },
+    {
+     "name": "Synthetic comp 9-4",
+     "sqft": 1718,
+     "price_per_sqft": 193,
+     "sale_price": 331574,
+     "condition": "updated",
+     "sale_date": "2026-09-02"
+    }
+   ]
+  },
+  "10": {
+   "sqft": 1452,
+   "comps": [
+    {
+     "name": "Synthetic comp 10-1",
+     "sqft": 1462,
+     "price_per_sqft": 135,
+     "sale_price": 197370,
+     "condition": "updated",
+     "sale_date": "2026-09-01"
+    },
+    {
+     "name": "Synthetic comp 10-2",
+     "sqft": 1327,
+     "price_per_sqft": 142,
+     "sale_price": 188434,
+     "condition": "renovated",
+     "sale_date": "2026-09-13"
+    },
+    {
+     "name": "Synthetic comp 10-3",
+     "sqft": 1349,
+     "price_per_sqft": 148,
+     "sale_price": 199652,
+     "condition": "updated",
+     "sale_date": "2026-07-20"
+    },
+    {
+     "name": "Synthetic comp 10-4",
+     "sqft": 1412,
+     "price_per_sqft": 155,
+     "sale_price": 218860,
+     "condition": "renovated",
+     "sale_date": "2026-05-28"
+    }
+   ]
+  },
+  "11": {
+   "sqft": 1469,
+   "comps": [
+    {
+     "name": "Synthetic comp 11-1",
+     "sqft": 1464,
+     "price_per_sqft": 143,
+     "sale_price": 209352,
+     "condition": "renovated",
+     "sale_date": "2026-06-04"
+    },
+    {
+     "name": "Synthetic comp 11-2",
+     "sqft": 1542,
+     "price_per_sqft": 165,
+     "sale_price": 254430,
+     "condition": "updated",
+     "sale_date": "2026-08-27"
+    },
+    {
+     "name": "Synthetic comp 11-3",
+     "sqft": 1525,
+     "price_per_sqft": 183,
+     "sale_price": 279075,
+     "condition": "renovated",
+     "sale_date": "2026-06-17"
+    },
+    {
+     "name": "Synthetic comp 11-4",
+     "sqft": 1428,
+     "price_per_sqft": 205,
+     "sale_price": 292740,
+     "condition": "renovated",
+     "sale_date": "2026-11-17"
+    }
+   ]
+  },
+  "12": {
+   "sqft": 1552,
+   "comps": [
+    {
+     "name": "Synthetic comp 12-1",
+     "sqft": 1612,
+     "price_per_sqft": 177,
+     "sale_price": 285324,
+     "condition": "updated",
+     "sale_date": "2026-09-12"
+    },
+    {
+     "name": "Synthetic comp 12-2",
+     "sqft": 1678,
+     "price_per_sqft": 183,
+     "sale_price": 307074,
+     "condition": "updated",
+     "sale_date": "2026-11-08"
+    },
+    {
+     "name": "Synthetic comp 12-3",
+     "sqft": 1562,
+     "price_per_sqft": 189,
+     "sale_price": 295218,
+     "condition": "updated",
+     "sale_date": "2026-10-08"
+    },
+    {
+     "name": "Synthetic comp 12-4",
+     "sqft": 1587,
+     "price_per_sqft": 195,
+     "sale_price": 309465,
+     "condition": "renovated",
+     "sale_date": "2026-11-08"
+    }
+   ]
+  },
+  "13": {
+   "sqft": 1915,
+   "comps": [
+    {
+     "name": "Synthetic comp 13-1",
+     "sqft": 1921,
+     "price_per_sqft": 148,
+     "sale_price": 284308,
+     "condition": "updated",
+     "sale_date": "2026-10-01"
+    },
+    {
+     "name": "Synthetic comp 13-2",
+     "sqft": 2102,
+     "price_per_sqft": 156,
+     "sale_price": 327912,
+     "condition": "updated",
+     "sale_date": "2026-08-09"
+    },
+    {
+     "name": "Synthetic comp 13-3",
+     "sqft": 1797,
+     "price_per_sqft": 162,
+     "sale_price": 291114,
+     "condition": "updated",
+     "sale_date": "2026-08-26"
+    },
+    {
+     "name": "Synthetic comp 13-4",
+     "sqft": 2082,
+     "price_per_sqft": 170,
+     "sale_price": 353940,
+     "condition": "updated",
+     "sale_date": "2026-07-03"
+    }
+   ]
+  },
+  "14": {
+   "sqft": 1512,
+   "comps": [
+    {
+     "name": "Synthetic comp 14-1",
+     "sqft": 1502,
+     "price_per_sqft": 140,
+     "sale_price": 210280,
+     "condition": "updated",
+     "sale_date": "2026-06-16"
+    },
+    {
+     "name": "Synthetic comp 14-2",
+     "sqft": 1549,
+     "price_per_sqft": 148,
+     "sale_price": 229252,
+     "condition": "renovated",
+     "sale_date": "2026-08-21"
+    },
+    {
+     "name": "Synthetic comp 14-3",
+     "sqft": 1464,
+     "price_per_sqft": 154,
+     "sale_price": 225456,
+     "condition": "renovated",
+     "sale_date": "2026-11-22"
+    },
+    {
+     "name": "Synthetic comp 14-4",
+     "sqft": 1397,
+     "price_per_sqft": 162,
+     "sale_price": 226314,
+     "condition": "updated",
+     "sale_date": "2026-11-23"
+    }
+   ]
+  },
+  "15": {
+   "sqft": 1682,
+   "comps": [
+    {
+     "name": "Synthetic comp 15-1",
+     "sqft": 1659,
+     "price_per_sqft": 163,
+     "sale_price": 270417,
+     "condition": "updated",
+     "sale_date": "2026-05-26"
+    },
+    {
+     "name": "Synthetic comp 15-2",
+     "sqft": 1832,
+     "price_per_sqft": 171,
+     "sale_price": 313272,
+     "condition": "updated",
+     "sale_date": "2026-08-13"
+    },
+    {
+     "name": "Synthetic comp 15-3",
+     "sqft": 1763,
+     "price_per_sqft": 179,
+     "sale_price": 315577,
+     "condition": "renovated",
+     "sale_date": "2026-10-06"
+    },
+    {
+     "name": "Synthetic comp 15-4",
+     "sqft": 1570,
+     "price_per_sqft": 187,
+     "sale_price": 293590,
+     "condition": "renovated",
+     "sale_date": "2026-05-05"
+    }
+   ]
+  },
+  "16": {
+   "sqft": 1702,
+   "comps": [
+    {
+     "name": "Synthetic comp 16-1",
+     "sqft": 1739,
+     "price_per_sqft": 162,
+     "sale_price": 281718,
+     "condition": "updated",
+     "sale_date": "2026-10-12"
+    },
+    {
+     "name": "Synthetic comp 16-2",
+     "sqft": 1584,
+     "price_per_sqft": 170,
+     "sale_price": 269280,
+     "condition": "renovated",
+     "sale_date": "2026-05-01"
+    },
+    {
+     "name": "Synthetic comp 16-3",
+     "sqft": 1803,
+     "price_per_sqft": 178,
+     "sale_price": 320934,
+     "condition": "renovated",
+     "sale_date": "2026-09-24"
+    },
+    {
+     "name": "Synthetic comp 16-4",
+     "sqft": 1849,
+     "price_per_sqft": 186,
+     "sale_price": 343914,
+     "condition": "updated",
+     "sale_date": "2026-11-07"
+    }
+   ]
+  },
+  "17": {
+   "sqft": 1508,
+   "comps": [
+    {
+     "name": "Synthetic comp 17-1",
+     "sqft": 1421,
+     "price_per_sqft": 134,
+     "sale_price": 190414,
+     "condition": "renovated",
+     "sale_date": "2026-11-19"
+    },
+    {
+     "name": "Synthetic comp 17-2",
+     "sqft": 1455,
+     "price_per_sqft": 142,
+     "sale_price": 206610,
+     "condition": "updated",
+     "sale_date": "2026-11-05"
+    },
+    {
+     "name": "Synthetic comp 17-3",
+     "sqft": 1375,
+     "price_per_sqft": 150,
+     "sale_price": 206250,
+     "condition": "updated",
+     "sale_date": "2026-08-22"
+    },
+    {
+     "name": "Synthetic comp 17-4",
+     "sqft": 1533,
+     "price_per_sqft": 158,
+     "sale_price": 242214,
+     "condition": "updated",
+     "sale_date": "2026-11-17"
+    }
+   ]
+  },
+  "18": {
+   "sqft": 1466,
+   "comps": [
+    {
+     "name": "Synthetic comp 18-1",
+     "sqft": 1472,
+     "price_per_sqft": 166,
+     "sale_price": 244352,
+     "condition": "renovated",
+     "sale_date": "2026-11-15"
+    },
+    {
+     "name": "Synthetic comp 18-2",
+     "sqft": 1547,
+     "price_per_sqft": 175,
+     "sale_price": 270725,
+     "condition": "renovated",
+     "sale_date": "2026-11-26"
+    },
+    {
+     "name": "Synthetic comp 18-3",
+     "sqft": 1363,
+     "price_per_sqft": 183,
+     "sale_price": 249429,
+     "condition": "renovated",
+     "sale_date": "2026-08-20"
+    },
+    {
+     "name": "Synthetic comp 18-4",
+     "sqft": 1532,
+     "price_per_sqft": 192,
+     "sale_price": 294144,
+     "condition": "renovated",
+     "sale_date": "2026-07-22"
+    }
+   ]
+  },
+  "19": {
+   "sqft": 1665,
+   "comps": [
+    {
+     "name": "Synthetic comp 19-1",
+     "sqft": 1759,
+     "price_per_sqft": 146,
+     "sale_price": 256814,
+     "condition": "renovated",
+     "sale_date": "2026-09-02"
+    },
+    {
+     "name": "Synthetic comp 19-2",
+     "sqft": 1581,
+     "price_per_sqft": 168,
+     "sale_price": 265608,
+     "condition": "updated",
+     "sale_date": "2026-05-25"
+    },
+    {
+     "name": "Synthetic comp 19-3",
+     "sqft": 1531,
+     "price_per_sqft": 188,
+     "sale_price": 287828,
+     "condition": "updated",
+     "sale_date": "2026-09-01"
+    },
+    {
+     "name": "Synthetic comp 19-4",
+     "sqft": 1751,
+     "price_per_sqft": 210,
+     "sale_price": 367710,
+     "condition": "renovated",
+     "sale_date": "2026-08-11"
+    }
+   ]
+  },
+  "20": {
+   "sqft": 2023,
+   "comps": [
+    {
+     "name": "Synthetic comp 20-1",
+     "sqft": 2100,
+     "price_per_sqft": 165,
+     "sale_price": 346500,
+     "condition": "updated",
+     "sale_date": "2026-09-18"
+    },
+    {
+     "name": "Synthetic comp 20-2",
+     "sqft": 2147,
+     "price_per_sqft": 173,
+     "sale_price": 371431,
+     "condition": "renovated",
+     "sale_date": "2026-10-17"
+    },
+    {
+     "name": "Synthetic comp 20-3",
+     "sqft": 2175,
+     "price_per_sqft": 181,
+     "sale_price": 393675,
+     "condition": "updated",
+     "sale_date": "2026-09-07"
+    },
+    {
+     "name": "Synthetic comp 20-4",
+     "sqft": 2160,
+     "price_per_sqft": 189,
+     "sale_price": 408240,
+     "condition": "renovated",
+     "sale_date": "2026-08-04"
+    }
+   ]
+  }
+ }
+}

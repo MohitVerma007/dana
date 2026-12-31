@@ -1,0 +1,15 @@
+{
+  "id": 11,
+  "address": "36 Juniper St",
+  "asking_price": 190500,
+  "beds": 3,
+  "baths": 1,
+  "year_built": 1953,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg",
+    "photos/3.jpg",
+    "photos/4.jpg"
+  ]
+}

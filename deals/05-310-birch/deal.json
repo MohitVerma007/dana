@@ -1,0 +1,15 @@
+{
+  "id": 5,
+  "address": "310 Birch St",
+  "asking_price": 229000,
+  "beds": 3,
+  "baths": 2,
+  "year_built": 1930,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg",
+    "photos/3.jpg",
+    "photos/4.jpg"
+  ]
+}

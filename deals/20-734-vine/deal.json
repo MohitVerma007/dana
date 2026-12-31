@@ -1,0 +1,13 @@
+{
+  "id": 20,
+  "address": "734 Vine St",
+  "asking_price": 208500,
+  "beds": 4,
+  "baths": 2.5,
+  "year_built": 2004,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg"
+  ]
+}

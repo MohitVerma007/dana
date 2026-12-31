@@ -1,0 +1,15 @@
+{
+  "id": 15,
+  "address": "88 Hazel St",
+  "asking_price": 245500,
+  "beds": 3,
+  "baths": 3,
+  "year_built": 1986,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg",
+    "photos/3.jpg",
+    "photos/4.jpg"
+  ]
+}

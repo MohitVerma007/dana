@@ -1,0 +1,15 @@
+{
+  "id": 19,
+  "address": "50 Spruce St",
+  "asking_price": 179500,
+  "beds": 3,
+  "baths": 2,
+  "year_built": 1979,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg",
+    "photos/3.jpg",
+    "photos/4.jpg"
+  ]
+}

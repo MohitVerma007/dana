@@ -1,0 +1,15 @@
+{
+  "id": 3,
+  "address": "903 Alder St",
+  "asking_price": 220000,
+  "beds": 3,
+  "baths": 2,
+  "year_built": 1957,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg",
+    "photos/3.jpg",
+    "photos/4.jpg"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": 1,
+  "address": "118 Maple St",
+  "asking_price": 188000,
+  "beds": 4,
+  "baths": 2,
+  "year_built": 1972,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg",
+    "photos/2.jpg",
+    "photos/3.jpg"
+  ]
+}

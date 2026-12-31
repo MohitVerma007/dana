@@ -1,0 +1,12 @@
+{
+  "id": 14,
+  "address": "681 Tanner St",
+  "asking_price": 197500,
+  "beds": 3,
+  "baths": 2,
+  "year_built": 1966,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg"
+  ]
+}

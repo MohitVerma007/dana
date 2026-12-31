@@ -1,0 +1,21 @@
+id,folder,address,asking_price,beds,baths,year_built,occupancy,photo_count
+1,01-118-maple,118 Maple St,188000,4,2,1972,vacant,3
+2,02-27-harbor,27 Harbor St,319500,4,2.5,1979,vacant,2
+3,03-903-alder,903 Alder St,220000,3,2,1957,vacant,4
+4,04-44-quarry,44 Quarry St,222500,4,2,1960,vacant,2
+5,05-310-birch,310 Birch St,229000,3,2,1930,vacant,4
+6,06-61-linden,61 Linden St,326000,3,2.5,1998,vacant,3
+7,07-75-cobb,75 Cobb St,167000,3,2,1955,vacant,4
+8,08-212-fern,212 Fern St,318500,4,3,2008,vacant,2
+9,09-8-mercer,8 Mercer St,242000,3,3,1997,vacant,1
+10,10-519-dale,519 Dale St,170500,3,2,1920,vacant,3
+11,11-36-juniper,36 Juniper St,190500,3,1,1953,vacant,4
+12,12-140-sutton,140 Sutton St,343000,3,2,1980,vacant,2
+13,13-22-orchard,22 Orchard St,217000,4,2.5,2009,vacant,3
+14,14-681-tanner,681 Tanner St,197500,3,2,1966,vacant,1
+15,15-88-hazel,88 Hazel St,245500,3,3,1986,vacant,4
+16,16-407-pratt,407 Pratt St,190500,3,2,1979,vacant,2
+17,17-13-garnet,13 Garnet St,204500,3,2,1996,vacant,3
+18,18-266-hollis,266 Hollis St,223000,3,2,2006,vacant,4
+19,19-50-spruce,50 Spruce St,179500,3,2,1979,vacant,4
+20,20-734-vine,734 Vine St,208500,4,2.5,2004,vacant,2

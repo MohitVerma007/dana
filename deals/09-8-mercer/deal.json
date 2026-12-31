@@ -1,0 +1,12 @@
+{
+  "id": 9,
+  "address": "8 Mercer St",
+  "asking_price": 242000,
+  "beds": 3,
+  "baths": 3,
+  "year_built": 1997,
+  "occupancy": "vacant",
+  "photos": [
+    "photos/1.jpg"
+  ]
+}

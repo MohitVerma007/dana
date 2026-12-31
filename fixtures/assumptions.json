@@ -1,0 +1,9 @@
+{
+ "_notice": "SYNTHETIC DEMO DATA - not a real valuation or quote",
+ "acquisition_pct": 2,
+ "selling_pct": 7,
+ "monthly_holding": 1800,
+ "holding_months": 6,
+ "fixed_costs": 3000,
+ "target_profit": 30000
+}
