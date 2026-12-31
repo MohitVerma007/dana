@@ -54,7 +54,6 @@ Deal data + saved photo notes + demo data → `logic.py` → ranked list on scre
 | INSPECT | Check first: major damage, or only 1–2 photos |
 | SHORTLIST | Visit: asking price is at or below max offer |
 | NEGOTIATE | Ask for a lower price: max offer is at least 80% of asking |
-| PASS | Skip: everything else |
 
 ## Limits
 - Results are a demo, not real investment advice.
